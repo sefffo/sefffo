@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="364" viewBox="0 0 900 364">
-<title>Saif Lotfy | .NET backend engineer in Cairo, Egypt</title>
+<title>Saif Lotfy | .NET backend engineer in Cairo, Egypt | Founder and team lead at SUENO</title>
 <style>
 text{font:18px Arial,sans-serif;fill:#e6edf3}
 .label{font:bold 15px monospace;letter-spacing:1px;fill:#7ee787}
@@ -32,7 +32,7 @@ g{animation:build .32s ease-out backwards}
 <g style="animation-delay:585ms"><path fill="#19212b" d="M808 49h11v11h-11zM808 88h11v11h-11zM808 101h11v11h-11zM808 114h11v11h-11zM808 127h11v11h-11zM808 140h11v11h-11zM808 153h11v11h-11zM821 49h11v11h-11zM821 62h11v11h-11zM821 75h11v11h-11zM821 88h11v11h-11zM821 101h11v11h-11zM821 114h11v11h-11zM821 127h11v11h-11zM821 140h11v11h-11zM821 153h11v11h-11zM834 49h11v11h-11zM834 62h11v11h-11zM834 140h11v11h-11zM834 153h11v11h-11zM847 49h11v11h-11zM847 88h11v11h-11zM847 101h11v11h-11zM847 140h11v11h-11zM847 153h11v11h-11z"/><path fill="#103124" d="M847 75h11v11h-11zM847 114h11v11h-11z"/><path fill="#155338" d="M834 75h11v11h-11zM834 88h11v11h-11zM834 101h11v11h-11zM834 114h11v11h-11zM834 127h11v11h-11zM847 62h11v11h-11zM847 127h11v11h-11z"/><path fill="#56d364" d="M808 62h11v11h-11zM808 75h11v11h-11z"/></g>
 <g style="animation-delay:624ms"><path fill="#19212b" d="M860 62h11v11h-11zM860 88h11v11h-11zM860 114h11v11h-11zM860 140h11v11h-11zM860 153h11v11h-11z"/><path fill="#103124" d="M860 49h11v11h-11zM860 101h11v11h-11z"/><path fill="#155338" d="M860 75h11v11h-11zM860 127h11v11h-11z"/></g>
 <text x="31" y="201" class="head">.NET Backend Engineer</text>
-<text x="869" y="200" text-anchor="end" class="sub">C#  /  ASP.NET Core  /  Azure</text>
+<text x="869" y="200" text-anchor="end" class="label">Founder &amp; Team Lead · SUENO</text>
 <g style="animation-delay:700ms">
 <rect x="0.5" y="240.5" width="291" height="123" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="22" y="270" class="tag">AZKA</text>
