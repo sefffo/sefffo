@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://saif-lotfydev.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/seif-lotfy-769451310/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/saif-lotfy-769451310/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:saiflotfy26@gmail.com">Email</a> &nbsp; · &nbsp;
   <a href="https://github.com/sefffo?tab=repositories">Repositories</a>
 </p>
