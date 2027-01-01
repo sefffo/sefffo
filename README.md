@@ -1,4 +1,4 @@
-<img src="./assets/commit-grid.svg" width="100%" alt="Saif Lotfy, .NET backend engineer in Cairo, Egypt. About 70% less manual dispatch work at Azka, 20,000+ users on EGC LMS, and about 40% lower query latency on my e-commerce platform." />
+<img src="./assets/commit-grid.svg" width="100%" alt="Saif Lotfy, .NET backend engineer in Cairo, Egypt. Founder and team lead of SUENO. About 70% less manual dispatch work at Azka, 20,000+ users on EGC LMS, and about 40% lower query latency on my e-commerce platform." />
 
 <p align="center">
   <a href="https://saif-lotfydev.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -7,18 +7,33 @@
   <a href="https://github.com/sefffo?tab=repositories">Repositories</a>
 </p>
 
-I'm **Saif Lotfy**, a part-time software engineer at **SELECT Software Solutions** in Cairo. I build .NET services for identity, payments and real-time collaboration. I also lead **SUENO**, a project management platform that connects sprint planning with code review.
+I'm **Saif Lotfy**, a .NET backend engineer based in Cairo and the **founder and team lead of SUENO**. I work part-time at **SELECT Software Solutions** while finishing my Computer Science degree at **Benha National University**.
 
-## What I'm building
+I build identity, payment and real-time collaboration systems. I especially enjoy designing APIs that handle failure well. When a payment provider retries a callback or a reviewer resubmits a comment, the service should recognize the retry and perform the action only once.
 
-**OneGate · SELECT**  
-I led the architecture of a single sign-on platform for STC. On a team of three engineers, I connected applications through OpenID Connect and centralized session management.
+## SUENO · Founder & Team Lead
 
-**Delivery Hub · SELECT**  
-I designed a modular monolith with eight business modules so analysts, stakeholders and developers can review requirements together. I work across ASP.NET Core, PostgreSQL and React with TypeScript.
+**Which code implements this story, and what still needs review?** I founded SUENO to help teams answer that question directly from their sprint backlog. I lead our ten-person graduation project team, set the technical direction, plan sprints and coordinate API and frontend work.
 
-**SUENO · Graduation project**  
-I lead a ten-person team at Benha National University. I built GitHub sign-in, session management and automatic links between work items and code. Our backend now connects a user story to its branches, commits, pull requests, review threads and CI checks.
+When a developer names a branch `feature/APP-42-reset-password`, SUENO can link it to **APP-42**. A teammate can trace the story through commits, pull requests, review threads and CI checks. If someone corrects a link, the next sync respects that decision.
+
+**My engineering contributions**
+
+- **Architecture** · I designed the database foundation and the contracts between work tracking and GitHub integration. We organize our ASP.NET Core backend by use case, combining Clean Architecture, vertical slices and CQRS.
+- **Identity and access** · I built password, Google and GitHub sign-in, refresh token rotation and session controls. I separated the GitHub App's read access from actions that require a team member's authorization.
+- **Code review** · I implemented pull request and review synchronization. Before posting an inline comment, SUENO checks that the reviewer is looking at the same revision so feedback lands on the intended code.
+- **Developer workflow** · I reworked GitHub Actions to build the solution once and distribute integration tests across parallel jobs.
+
+**On the roadmap** · We're designing AI-assisted planning that turns requirements into draft backlog items and sprint proposals. Teams will be able to review and edit suggestions before applying them.
+
+## Technical expertise
+
+| Area | How I use it |
+| :--- | :--- |
+| Backend architecture | C#, ASP.NET Core and EF Core for modular monoliths and microservices. |
+| Identity and APIs | OpenID Connect and OAuth 2.0 for sign-in and delegated access, REST and GraphQL for integrations, SignalR for live updates. |
+| Data and messaging | PostgreSQL and SQL Server for transactional data, Redis for caching, RabbitMQ and MassTransit for asynchronous processing. |
+| Frontend and delivery | React, TypeScript and Angular for web apps. Docker, Azure, GitHub Actions and Jenkins for builds, tests and deployment. |
 
 ## Code you can explore
 
@@ -28,21 +43,28 @@ I lead a ten-person team at Benha National University. I built GitHub sign-in, s
 | **[ConnectO](https://github.com/sefffo/ConnectO)** | Built SignalR chat with typing indicators and read receipts. My [browser testing tool](https://github.com/sefffo/ConnectO-SignalR-Testing-Tool) shows chat and notification events side by side. |
 | **[E-Commerce API](https://github.com/sefffo/E-Commerce-dotnet-API)** | Cut query latency by **about 40%** with EF Core query tuning and Redis cache invalidation. Integrated Fawaterak and Stripe payments and built a [React admin dashboard](https://github.com/sefffo/ecommerce-dashboard). |
 
-## More engineering work
+## Professional experience
 
-- **Azka Technology** · I designed a multi-tenant notification service for email, SMS and push. Using RabbitMQ and MassTransit with transactional inboxes and outboxes helped prevent lost or duplicate messages.
-- **Code Way** · I owned the course, content, certificate and payment services for **EGC LMS**, a platform with **20,000+ users**. I made Paymob callbacks safe to retry and cut deployment time by **71%** with Docker and Jenkins.
-- **SELECT** · I worked on the frontend, API and deployment of **Petty Cash**, an internal expense tracker.
+**SELECT Software Solutions · Software Engineer**  
+I led architecture decisions on the three-engineer team that built **OneGate**, a single sign-on platform for STC. I also designed **Delivery Hub** as an eight-module application for gathering and reviewing requirements, and contributed to the frontend, API and deployment of **Petty Cash**.
 
-<details>
-<summary><strong>Side projects, teaching and education</strong></summary>
+**Azka Technology · Software Engineer Intern**  
+I built a field scheduling API and designed a multi-tenant service for email, SMS and push notifications. I used transactional inboxes and outboxes to prevent lost or duplicate messages, and Polly retries and circuit breakers to handle provider outages.
 
-I built **DevPulse**, a Windows widget for GitHub activity, and **PixelLab**, a Python image processing project. My [portfolio](https://github.com/sefffo/saif-portfolio) uses React, TypeScript and Three.js. I also built an [Angular storefront](https://github.com/sefffo/E-commApp).
+**Code Way · .NET Backend Developer Intern**  
+I owned the course, content, certificate and payment services for **EGC LMS**, a platform with **20,000+ users**. I made Paymob callbacks safe to retry and cut deployment time by **71%** with Docker and Jenkins.
 
-I've taught programming to students aged 10–18 at Savvy School and write about design patterns in Egyptian Arabic.
+## Teaching and education
+
+I've taught programming to students aged 10–18 at Savvy School. I also write about design patterns in Egyptian Arabic, using practical examples like switching image processing algorithms with the Strategy pattern.
 
 - **Benha National University** · B.Sc. Computer Science, expected June 2027 · 3.72/4.00 GPA · 3rd in class
 - **Route Academy** · Full-stack web development with ASP.NET Core and Angular · Top 1%
 - **ICPC 2024** · My team placed 14th out of 50 teams in the regional contest.
+
+<details>
+<summary><strong>Side projects</strong></summary>
+
+I built **DevPulse**, a Windows widget for GitHub activity, and **PixelLab**, a Python image processing project. My [portfolio](https://github.com/sefffo/saif-portfolio) uses React, TypeScript and Three.js. I also built an [Angular storefront](https://github.com/sefffo/E-commApp).
 
 </details>
